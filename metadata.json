@@ -1,0 +1,6 @@
+{
+  "name": "Dear Christmas",
+  "description": "Letters that feel like little gifts — craft heartfelt Christmas letters, custom flower bouquets, wax-sealed envelopes, and shareable digital keepsakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

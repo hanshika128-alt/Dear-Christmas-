@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --dc-burgundy-deep: #1b0609;
+    --dc-burgundy: #2f090e;
+    --dc-burgundy-rich: #4a0e16;
+    --dc-red: #7a121c;
+    --dc-gold: #d4af6a;
+    --dc-gold-light: #edd399;
+    --dc-gold-dark: #9e7834;
+    --dc-ivory: #faf4e8;
+    --dc-parchment: #efe0c4;
+    --dc-forest: #193524;
+    --dc-candle: #f6c87a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background-color: var(--dc-burgundy-deep);
+    color: var(--dc-ivory);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Font utility classes for studio & letter preview */
+.font-display-script {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-body-serif {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-hand-dancing {
+  font-family: 'Dancing Script', cursive;
+}
+
+.font-hand-caveat {
+  font-family: 'Caveat', cursive;
+}
+
+.font-hand-alex {
+  font-family: 'Alex Brush', cursive;
+}
+
+/* Paper grain & parchment textures */
+.paper-parchment {
+  background-color: #f0dfc0;
+  background-image:
+    radial-gradient(ellipse at 20% 15%, rgba(255, 250, 238, 0.72) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 85%, rgba(189, 150, 96, 0.28) 0%, transparent 60%),
+    radial-gradient(circle at 50% 50%, rgba(244, 229, 200, 0.5) 0%, rgba(226, 200, 156, 0.65) 100%);
+  box-shadow:
+    inset 0 0 42px rgba(139, 98, 48, 0.25),
+    0 24px 55px -12px rgba(0, 0, 0, 0.65);
+}
+
+.paper-ivory {
+  background-color: #faf4e8;
+  background-image:
+    radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.8) 0%, transparent 60%),
+    linear-gradient(135deg, rgba(235, 220, 192, 0.25) 0%, rgba(250, 244, 232, 0) 100%);
+  box-shadow:
+    inset 0 0 28px rgba(180, 150, 100, 0.14),
+    0 24px 55px -12px rgba(0, 0, 0, 0.6);
+}
+
+.paper-linen {
+  background-color: #f4f5f2;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(160, 175, 185, 0.05) 0px, rgba(160, 175, 185, 0.05) 1px, transparent 1px, transparent 4px),
+    repeating-linear-gradient(90deg, rgba(160, 175, 185, 0.05) 0px, rgba(160, 175, 185, 0.05) 1px, transparent 1px, transparent 4px),
+    radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.85) 0%, rgba(228, 236, 238, 0.5) 100%);
+  box-shadow:
+    inset 0 0 32px rgba(110, 130, 145, 0.14),
+    0 24px 55px -12px rgba(0, 0, 0, 0.6);
+}
+
+.paper-blush {
+  background-color: #f8ece8;
+  background-image:
+    radial-gradient(ellipse at 15% 15%, rgba(255, 250, 248, 0.85) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(212, 160, 155, 0.22) 0%, transparent 60%);
+  box-shadow:
+    inset 0 0 35px rgba(155, 95, 95, 0.16),
+    0 24px 55px -12px rgba(0, 0, 0, 0.6);
+}
+
+.paper-botanical {
+  background-color: #f3f0e4;
+  background-image:
+    radial-gradient(ellipse at 80% 15%, rgba(255, 254, 246, 0.75) 0%, transparent 55%),
+    radial-gradient(ellipse at 15% 90%, rgba(145, 165, 130, 0.2) 0%, transparent 60%);
+  box-shadow:
+    inset 0 0 35px rgba(80, 105, 70, 0.16),
+    0 24px 55px -12px rgba(0, 0, 0, 0.6);
+}
+
+.paper-crimson-gold {
+  background-color: #fcf5e8;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(255, 252, 244, 0.9) 0%, rgba(240, 224, 194, 0.55) 100%);
+  box-shadow:
+    inset 0 0 0 8px #7a121c,
+    inset 0 0 0 11px #d4af6a,
+    inset 0 0 36px rgba(122, 18, 28, 0.16),
+    0 24px 55px -12px rgba(0, 0, 0, 0.65);
+}
+
+/* Subtle candlelight & twinkling fairy lights */
+@keyframes dcTwinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes dcCandleFlicker {
+  0%, 100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  70% {
+    opacity: 0.78;
+    transform: scale(0.97);
+  }
+}
+
+@keyframes dcFadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-twinkle {
+  animation: dcTwinkle 3.2s ease-in-out infinite;
+}
+
+.animate-candle {
+  animation: dcCandleFlicker 4s ease-in-out infinite;
+}
+
+.animate-view-enter {
+  animation: dcFadeSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* 3D Envelope & Unfolding Letter transitions */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-twinkle,
+  .animate-candle,
+  .animate-view-enter {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek scrollbar for studio panels */
+.dc-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.dc-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.dc-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 106, 0.32);
+  border-radius: 9999px;
+}
+.dc-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 106, 0.55);
+}
